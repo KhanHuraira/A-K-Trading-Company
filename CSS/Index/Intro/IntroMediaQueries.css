@@ -1,0 +1,27 @@
+@media screen and (max-width: 800px) {
+
+    .intro{       
+        flex-direction: column-reverse;
+    }
+
+    .introPara, .introCarousel{
+        width: 100%;
+        padding: 7% 0;        
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+
+    .carousel{
+        aspect-ratio: 3/4;
+    }
+        .carouselImgs{
+            height: 100%;
+        }
+            .carouselImgs::scroll-marker-group{
+                position: absolute;
+                bottom: -7%;
+            }
+    
+}

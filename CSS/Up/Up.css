@@ -1,0 +1,31 @@
+body{
+    position: relative;
+}
+.up{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--mutedGold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bGProcelain);
+    cursor: pointer;
+}
+.up:active {
+    color: #666;
+    box-shadow: inset -5px -5px 10px white,inset 5px 5px 10px #7e7c79;
+}
+
+    .upArrow{
+        font-family: "Material Symbols Outlined";
+        font-size: 20px;
+        font-weight: normal;
+        line-height: 1;
+        font-style: normal;
+        -webkit-font-smoothing: antialiased;
+        color: #76561c;
+    }

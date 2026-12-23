@@ -1,0 +1,9 @@
+.productsDescription{
+    width: 80%;
+    padding: 50px 10% 0;
+    font-size: var(--fontSize);
+    display: none;
+    align-items: center;
+    justify-content: flex-start;
+    color: brown;
+}

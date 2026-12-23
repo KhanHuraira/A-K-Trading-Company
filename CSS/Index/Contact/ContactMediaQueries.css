@@ -1,0 +1,16 @@
+ @media (max-width: 900px) {
+
+    .contactContainer {
+        padding: 60px 35px;
+    }
+          
+}
+
+ @media (max-width: 600px) {
+
+    .contactContainer {
+        padding: 50px 22px;
+        border-radius: 25px;
+    }
+          
+}

@@ -1,0 +1,40 @@
+@media screen and (max-width: 1100px) {
+
+    .productCategoriesItems{
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 950px) {
+
+    .productCategoriesItem{
+        width: 90%;
+    }
+
+}
+
+@media screen and (max-width: 750px) {
+
+    .productCategoriesHeadin1{
+        margin-bottom: 25px;
+    }
+
+    .productCategoriesItem{
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 650px) {
+
+    .productCategoriesItem{
+        max-height: none;
+        flex-direction: column !important;
+    }
+
+        .productCategoriesItem img{
+                width: 100%;
+        }
+
+}

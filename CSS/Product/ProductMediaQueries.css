@@ -1,0 +1,33 @@
+@media screen and (max-width: 985px) {
+
+    .productWrapper{
+        flex-direction: column;
+    }
+
+        .productImgBox{
+            width: 100%;
+        }
+
+        .productDetails{
+            width: 100%;
+        }
+
+            .productDetails h1{
+                font-size: var(--largerSideHeadingFontSize);
+                font-weight: 600;
+            }
+
+            .buyNow{
+                padding-left: 0;
+                justify-content: center;
+            }
+    
+}
+
+@media screen and (max-width: 500px) {
+
+    .productDetails h1{
+        font-size: var(--sideHeadingFontSize);
+    }
+
+}

@@ -1,0 +1,83 @@
+.clients{
+    width: 80%;
+    padding-inline: 10%;
+    padding-top: 80px;
+}
+
+    .clientsContainer{
+        margin: auto;
+    }
+
+        .clientsHeading{
+            text-align: center;
+        }
+
+            .clientsHeading1{
+                color: var(--mutedGold);
+                font-size: var(--fontSize);
+                letter-spacing: 5px;
+                margin-bottom: 12px;
+            }
+
+            .clientsHeading2{
+                font-size: var(--headingFontSize);
+                font-weight: 500;
+                color: #403A34;
+                line-height: 1;
+            }
+
+            .clientsPara{
+                max-width: 650px;
+                margin: 20px auto 0;
+                color: var(--desc);
+                font-size: var(--smallFontSize);
+                line-height: 1.8;
+                letter-spacing: 0.8px;
+            }
+        
+        .clientsGrid{
+            margin-top: 65px;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+        }
+
+            .clientsGridCard{
+                padding: 50px 20px;
+                text-align: center;
+                border: 1px solid rgba(64,58,52,.25);
+                border-right: none;
+            }
+
+            .clientsGridCard:first-child{
+                border-left: none;
+            }
+
+            .clientsGridCard:last-child{
+                border-right: none;
+            }
+
+                .clientsGridCard div{
+                    width: 55px;
+                    height: 55px;
+                    margin: 0 auto 20px;
+                    border: 1px solid #A98455;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: var(--mutedGold);
+                    font-size: var(--fontSize);
+                    box-shadow: -5px -5px 10px white,5px 5px 10px #7e7c79;
+                }
+
+                .clientsGridCard h3{
+                    font-size: var(--fontSize);
+                    font-weight: 500;
+                    margin-bottom: 10px;
+                }
+
+                .clientsGridCard p{
+                    color: #9B8E7C;
+                    font-size: var(--smallFontSize);
+                    line-height: 1.6;
+                }

@@ -1,0 +1,46 @@
+/* @media screen and (min-width: 768px) {
+
+    .navBtnMainLink span, .navBtnMainLinkArrow{
+        transition: all .3s;
+    }
+    
+    .navBtnMainLink:hover span:first-child{
+        padding-left: 35px;
+    }
+    .navBtnMainLink:hover span{
+        color: var(--bGProcelain);
+    }
+
+    .submenu a{
+        transition: all .3s;
+    }
+                            
+    .submenu a:hover{
+        color: var(--bGProcelain);
+        padding-left: 15px;
+    }
+    
+} */
+
+@media screen and (max-width: 768px) {
+    
+    .navTab{
+        width: 60%;
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+
+    nav{
+        width: 80%;
+        padding-inline: 7.5%;
+        margin-inline: 2.5%;
+    }
+    
+    .navTab{
+        width: 100%;
+        border-radius: 0;
+    }
+
+}

@@ -1,0 +1,75 @@
+.whyUs{
+    width: 80%;
+    padding-inline: 10%;
+    padding-top: 80px;
+}
+
+    .whyUsContainer{
+        margin: auto;
+    }
+
+        .whyUsHeading{
+            text-align: center;
+        }
+
+            .whyUsHeading1{
+                color: var(--mutedGold);
+                font-size: var(--fontSize);
+                letter-spacing: 5px;
+                margin-bottom: 12px;
+            }
+
+            .whyUsHeading2{
+                font-size: var(--headingFontSize);
+                font-weight: 500;
+                color: #403A34;
+                line-height: 1;
+            }
+
+            .whyUsHeadingPara{
+                max-width: 650px;
+                margin: 20px auto 0;
+                color: #9B8E7C;
+                font-size: var(--smallFontSize);
+                line-height: 1.8;
+                letter-spacing: 0.8px;
+            }
+
+        .whyUsGrid{
+            margin-top: 70px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+            .whyUsGridCard{
+                padding: 35px 25px;
+                border-top: 2px solid var(--mutedGold);
+                background: rgba(216,207,192,.28);
+                transition: .3s ease;
+                border-bottom-left-radius: 25px;
+                border-bottom-right-radius: 25px;
+            }
+
+            .whyUsGridCard:hover {
+                background: var(--sand);
+                transform: translateY(-5px);
+            }
+
+                .whyUsGridCard div{
+                    color: var(--mutedGold);
+                    font-size: var(--fontSize);
+                    margin-bottom: 25px;
+                }
+
+                .whyUsGridCard h3{
+                    font-size: var(--sideHeadingFontSize);
+                    font-weight: 500;
+                    margin-bottom: 15px;
+                }
+
+                .whyUsGridCard p{
+                    font-size: var(--smallFontSize);
+                    line-height: 1.8;
+                    letter-spacing: .4px;
+                }

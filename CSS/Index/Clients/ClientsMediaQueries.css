@@ -1,0 +1,68 @@
+@media screen and (max-width: 1000px) {
+
+    .clientsGrid{
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+        .clientsGridCard:nth-child(1),
+        .clientsGridCard:nth-child(2),
+        .clientsGridCard:nth-child(3){
+            grid-column: span 2;
+        }
+
+        .clientsGridCard:nth-child(4){
+            grid-column: 2 / span 2;
+            border-top: none;
+            border-left: none;
+        }
+
+        .clientsGridCard:nth-child(5){
+            grid-column: 4 / span 2;
+            border-top: none;
+        }
+    
+}
+
+@media screen and (max-width: 650px) {
+    
+    .clientsGrid{
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+        .clientsGridCard:nth-child(3){
+            border-top: none;
+            border-left: none;
+        }
+
+        .clientsGridCard:nth-child(4){
+            grid-column: span 2;
+            border-top: none;
+            border-left: 1px solid rgba(64,58,52,.25);
+        }
+
+        .clientsGridCard:nth-child(5){
+            grid-column: 2 / span 2;
+            border-top: none;
+            border-left: none;
+        }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .clientsGrid{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+        .clientsGridCard{
+            grid-column: span 1 !important;
+        }
+
+        .clientsGridCard:nth-child(2),
+        .clientsGridCard:nth-child(4){
+            border-left: none;
+            border-top: none;
+        }
+
+
+}

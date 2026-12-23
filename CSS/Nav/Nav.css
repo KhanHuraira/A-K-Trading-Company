@@ -1,0 +1,231 @@
+nav{
+    height: 60px;
+    width: 80%;
+    padding: 10px 5%;
+    margin: 20px 5% 0 5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border: 1px solid var(--mutedGold);
+    border-radius: 74px;
+    box-shadow: var(--boxShadow);
+}
+
+    .navBrandBox{
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+
+        .navBrandLogo{
+            height: 100%;
+            width: auto;
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+            box-shadow: 5px 5px 10px #7e7c79;
+        }
+
+        .navBrandName{
+            height: 100%;
+            display: flex;
+            align-items: center;
+            margin-left: 10px;
+            font-size: var(--secondryHeadingFontSize);
+            font-weight: 500;
+            text-shadow: var(--textShadow);
+        }
+
+    .navBtnBox{
+        height: 100%;
+        aspect-ratio: 1/1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .navBtn{
+            height: 90%;
+            aspect-ratio: 1/1;
+            text-align: center;
+            padding: 10px;
+            border-radius: 10px;
+            background: #fefefe;
+            cursor: pointer;
+            border: 1px solid #e8e8e8;
+            transition: all 0.3s;
+            box-shadow: 5px 5px 10px #7e7c79;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+        }
+
+        .navBtn:active {
+            color: #666;
+            box-shadow: inset 4px 4px 12px #c5c5c5, inset -4px -4px 12px #ffffff;
+        }
+
+            .navBtn span{
+                display: block;
+                height: 2px;
+                width: 100%;
+                background-color: black;
+            }
+
+        .navTab{
+            position: fixed;
+            display: none;
+            height: calc(100dvh);
+            width: 40%;
+            top: 0;
+            right: -45%;
+            background-color: var(--secondryBG);
+            border: 2px solid var(--mutedGold);
+            border-right: none;
+            box-shadow: -10px 0 10px #969799;
+            border-radius:  20px 0 0 20px;
+            transition: all 0.3s;
+            z-index: 10;
+        }
+
+            .navTab{
+                padding-inline: 20px;
+                box-sizing: border-box;
+            }
+
+                .navTabCloseBtnBox{
+                    height: 60px;
+                    width: 100%;
+                    margin-block: 30px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: flex-end;
+                }
+
+                    .navTabCloseBtn{
+                        position: relative;
+                        height: 90%;
+                        aspect-ratio: 1/1;
+                        margin-right: 5%;
+                        padding: 10px;
+                        border-radius: 10px;
+                        background: #212121;
+                        cursor: pointer;
+                        border: none;
+                        transition: all 0.3s;
+                        box-shadow: 6px 6px 12px #000, -6px -6px 12px #2f2f2f;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                    }
+
+                    .navTabCloseBtn:active {
+                        color: #666;
+                        box-shadow: inset 4px 4px 12px #000, inset -4px -4px 12px #1f1f1f;
+                    }
+
+                        .navTabCloseBtn span{
+                            position: absolute;
+                            display: block;
+                            height: 3px;
+                            width: 80%;
+                            background-color: var(--pebbleGrey);
+                        }
+
+                        .navTabCloseBtn span:nth-child(1){
+                            transform: rotate(45deg);
+                        }
+
+                        .navTabCloseBtn span:nth-child(2){
+                            transform: rotate(135deg);
+                        }
+
+                .navTabBtnsBox{
+                    height: calc(100dvh - 230px);
+                    display: flex;
+                    flex-direction: column;
+                    overflow-y: auto;
+                }
+
+                    .navBtnLink{
+                        border-top: .5px solid var(--bGProcelain);
+                        padding: 20px;
+                        cursor: pointer;
+                    }
+                    .navBtnLink:last-child{
+                        border-bottom: .5px solid var(--bGProcelain);
+                    }
+
+                        .navBtnMainLink{
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            text-decoration: none;
+                        }
+                        .navBtnMainLink:hover span:first-child{
+                            padding-left: 35px;
+                        }
+                        .navBtnMainLink:hover span{
+                            color: var(--bGProcelain);
+                        }
+
+                            .navBtnMainLink span{
+                                color: var(--pebbleGrey);
+                                font-size: var(--largerSideHeadingFontSize);
+                                transition: all .5s;
+                            }
+
+                            .navBtnMainLinkArrow{
+                                font-family: Arial, sans-serif;
+                                font-size: 24px;
+                                transition: transform .3s;
+                            }
+                            .navBtnMainLink.active .navBtnMainLinkArrow{
+                                transform: rotate(180deg);
+                            }
+
+                        .submenu{
+                            display: none;
+                            flex-direction: column;
+                            padding-left: 50px;
+                        }
+
+                            .submenu a{
+                                color: var(--pebbleGrey);
+                                text-decoration: none;
+                                font-size: var(--fontSize);
+                                padding-top: 20px;
+                                transition: all .5s;
+                            }
+                            
+                            .submenu a:hover{
+                                color: var(--bGProcelain);
+                                padding-left: 15px;
+                            }
+
+                .navTabBrandBox{
+                    height: 60px;
+                    padding: 25px 0;
+                    display: flex;
+                    flex-direction: row;
+                }
+
+                    .navTabBrandLogo{
+                        height: 100%;
+                        width: auto;
+                        aspect-ratio: 1/1;
+                        border-radius: 50%;
+                        box-shadow: var(--darkBoxShadow);
+                    }
+
+                    .navTabBrandName{
+                        height: 100%;
+                        display: flex;
+                        align-items: center;
+                        margin-left: 10px;
+                        font-weight: 500;
+                        font-size: var(--headingFontSize);
+                        text-shadow: var(--darkTextShadow);
+                        color: var(--bGProcelain);
+                    }
+                    

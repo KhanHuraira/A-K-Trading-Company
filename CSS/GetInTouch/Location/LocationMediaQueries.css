@@ -1,0 +1,41 @@
+@media screen and (max-width: 1024px) {
+    
+    .location{
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .locationMapWrapper{
+        width: 80%;
+        aspect-ratio: 1/1;
+    }
+
+    .locationDetails{
+        width: 60%;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .locationMapWrapper{
+        width: 90%;
+    }
+
+    .locationDetails{
+        width: 70%;
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+
+    .locationMapWrapper{
+        width: 100%;
+    }
+
+    .locationDetails{
+        width: 100%;
+    }
+    
+}

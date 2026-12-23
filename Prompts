@@ -1,0 +1,43 @@
+im creating a web site portfolio for my product advertsement of my interior decor shop and i want that to rank at high position at googlr search thats why i want seo tags for my all pages of website 
+
+,{   
+        "productId" : "1001",
+        "productImgUrl" : "Images/ProductsImages/Wall Elements/Wallpapers/1038.jpg",
+        "productDescription" : "Elegant dusty rose pink wallpaper with a subtle textured finish for modern interiors.",
+        "productName" : "Rose Pink Textured Wallpaper",
+        "productCategory" : "Wallpaper",
+        "productType" : "Wall Elements",
+        "productSEOTags" : {
+            "title" : "Dusty Rose Pink Textured Wallpaper | A K Trading Company",
+            "description" : "Discover elegant dusty rose pink textured wallpaper with a subtle finish for modern interiors at A K Trading Company.",
+            "keywords" : "dusty rose pink wallpaper, pink textured wallpaper, blush pink wallpaper, decorative wall covering, modern wallpaper, interior wall treatments",
+            "canonical" : "https : //YOURDOMAIN.com/products/dusty-rose-pink-textured-wallpaper",
+            "og_type" : "product",
+            "og_title" : "Dusty Rose Pink Textured Wallpaper | A K Trading Company",
+            "og_description" : "Discover elegant dusty rose pink textured wallpaper with a subtle finish for modern interiors.",
+            "og_image" : "YOUR_PUBLIC_PRODUCT_IMAGE_URL",
+            "og_url" : "https : //YOURDOMAIN.com/products/dusty-rose-pink-textured-wallpaper",
+            "og_site_name" : "A K Trading Company",
+            "twitter_card" : "summary_large_image",
+            "twitter_title" : "Dusty Rose Pink Textured Wallpaper | A K Trading Company",
+            "twitter_description" : "Elegant dusty rose pink textured wallpaper for modern interiors.",
+            "twitter_image" : "YOUR_PUBLIC_PRODUCT_IMAGE_URL"
+        }
+    }
+
+
+im storing it in json
+
+my product page is dynamic a single page is representing all product , by chnaging data init based on product id
+
+so ill give you my product image based on that gimme all the the details according to that 
+productDescription
+productName
+
+and all seo tags
+
+keep descripton max 200 char
+
+always mention color in description so that user can also get it by color name
+
+productName is main keyword dont use it more than 1.5% in productDescription

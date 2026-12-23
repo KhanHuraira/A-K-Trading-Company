@@ -1,0 +1,86 @@
+.contact{
+    width: 80%;
+    padding-inline: 10%;
+    padding-top: 80px;
+}
+
+    .contactContainer{
+        margin: auto;
+        order: 1px solid var(--mutedGold);
+        border-radius: 35px;
+        border: 1px solid var(--mutedGold);
+        padding: 75px 80px;
+        box-shadow:var(--boxShadow);
+        text-align: center;
+    }
+
+        .contactHeading{
+            text-align: center;
+        }
+
+            .contactHeading div{
+                color: var(--mutedGold);
+                font-size: var(--fontSize);
+                letter-spacing: 5px;
+                margin-bottom: 18px;
+            }
+
+            .contactHeading h2{
+                color: black;
+                font-size: var(--largeHeadingFontSize);
+                font-weight: 500;
+                line-height: 1;
+                margin-bottom: 25px;
+            }
+
+            .contactHeading p{
+                max-width: 650px;
+                margin: auto;
+                color: var(--desc);
+                font-size: var(--smallFontSize);
+                line-height: 1.8;
+                letter-spacing: 0.8px;
+            }
+
+        .contactButtons{
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+            .contactBtn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                min-width: 170px;
+                padding: 15px 28px;
+                border-radius: 30px;
+                text-decoration: none;
+                font-size: var(--fontSize);
+                letter-spacing: 1px;
+                transition: all 0.3s ease;
+            }
+
+            .btnDark {
+                background: var(--secondryBG);
+                color: white;
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            }
+
+            .btnDark:hover {
+                background: var(--mutedGold);
+                transform: translateY(-3px);
+            }
+
+            .btnOutline {
+                border: 1px solid #92713d;
+                background: transparent;
+            }
+
+            .btnOutline:hover {
+                background: var(--mutedGold);
+                color: white;
+                transform: translateY(-3px);
+            }

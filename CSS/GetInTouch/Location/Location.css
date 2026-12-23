@@ -1,0 +1,89 @@
+.location{
+    width: 80%;
+    padding-inline: 10%;
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+    .locationMapWrapper{
+        width: 60%;
+        height: -webkit-fill-available;
+        box-shadow: var(--boxShadow);
+        border-radius: 25px;
+        overflow: hidden;
+    }
+
+        .locationMapWrapper iframe{
+            height: 100%;
+            width: 100%;
+            border: none;
+        }
+
+    .locationDetails{
+        width: 35%;
+        box-shadow: var(--boxShadow);
+        border-radius: 50px;
+        overflow: hidden;
+    }
+
+        .locationDetailsIntro{
+            height: 200px;
+            background-image: url(https://images.unsplash.com/photo-1600210492493-0946911123ea?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+            background-position: center;
+            background-size: cover;
+            padding: 15px;
+            display: flex;
+            align-items: flex-end;
+        }
+
+            .locationDetailsIntroHeadingWrapper{
+                width: fit-content;
+                max-width: 100%;
+                padding: 7px;
+                border-radius: 10px;
+                background-color: rgba(0, 0, 0, 0.188);
+                backdrop-filter: blur(10px) saturate();
+            }
+
+                .locationDetailsIntroSubHeading{
+                    font-size: var(--smallFontSize);
+                    color: var(--mutedGold);
+                }
+
+                .locationDetailsIntroHeading{
+                    color: black;
+                }
+
+        .locationDetailsDiv{
+            height: calc(70% - 90px);
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+            .locationDetailsDivData{
+                width: 100%;
+                display: flex;
+                flex-direction: row;
+            }
+
+                .locationDetailsDivData div{
+                    width: 70px;
+                }
+                
+                .locationDetailsDivData p{
+                    font-size: var(--smallFontSize);
+                    letter-spacing: 1px;
+                }
+
+                    .locationDetailsDivData p span{
+                        display: inline-block;
+                        font-size: var(--smallFontSize);
+                        font-weight: 700;
+                        letter-spacing: .5px;
+                        color: var(--mutedGold);
+                        margin-bottom: 5px;
+                    }

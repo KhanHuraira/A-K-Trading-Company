@@ -1,0 +1,33 @@
+@media screen and (max-width: 1024px) {
+    
+    .searchBoxWrapper{
+        width: 50%;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .search{
+        flex-direction: column;
+        gap: 25px;
+    }
+    
+    .searchBoxWrapper{
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 425px) {
+    
+    .searchProduct{
+        width: 60%;
+        padding-inline: 20%;
+    }
+
+    .fa-solid{
+        width: 20%;
+    }
+
+}
