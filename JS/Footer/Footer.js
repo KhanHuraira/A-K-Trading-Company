@@ -1,4 +1,3 @@
-
 // ==================== FOOTER ====================
 
 const footer = document.querySelector("#footer");
@@ -74,12 +73,16 @@ const quickLinks = [
     }
 ];
 
-quickLinks.forEach(link => {
+console.log(quickLinks[0].href);
+
+quickLinks.forEach(async(link) => {
+
+    await getCredentials();
 
     const listItem = document.createElement("li");
 
     const anchor = document.createElement("a");
-    anchor.href = window.location.origin + link.href;
+    anchor.href = credentials.url + link.href;
     anchor.textContent = link.text;
 
     listItem.append(anchor);
@@ -126,12 +129,14 @@ const collections = [
     }
 ];
 
-collections.forEach(collection => {
+collections.forEach(async (collection) => {
+
+    await getCredentials();
 
     const listItem = document.createElement("li");
 
     const anchor = document.createElement("a");
-    anchor.href = window.location.origin + collection.href;
+    anchor.href = credentials.url + collection.href;
     anchor.textContent = collection.text;
 
     listItem.append(anchor);

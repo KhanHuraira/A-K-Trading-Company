@@ -2,6 +2,18 @@ const nav = document.querySelector("#nav");
 
 const fragment = document.createDocumentFragment();
 
+let credentials = [];
+
+async function getCredentials(){
+    
+    const res = await fetch("../../../Data/Credentials.json");
+
+    const data = await res.json();
+    
+    credentials = await data;
+
+}
+
 // ==================== NAV BRAND BOX ====================
 
 const navBrandBox = document.createElement("div");
@@ -117,14 +129,16 @@ const homeLinks = [
     }
 ];
 
-homeLinks.forEach(link => {
+homeLinks.forEach(async(link) => {
+
+    await getCredentials();
 
     const anchor = document.createElement("a");
 
     anchor.classList.add("navBtnSubLink");
 
     anchor.textContent = link.text;
-    anchor.href = window.location.origin + link.href;
+    anchor.href = credentials.url + link.href;
 
     homeSubmenu.append(anchor);
 
@@ -182,14 +196,16 @@ const productLinks = [
     }
 ];
 
-productLinks.forEach(link => {
+productLinks.forEach(async(link) => {
+
+    await getCredentials();
 
     const anchor = document.createElement("a");
 
     anchor.classList.add("navBtnSubLink");
 
     anchor.textContent = link.text;
-    anchor.href = window.location.origin + link.href;
+    anchor.href = credentials.url + link.href;
     anchor.target = "_blank";
 
     productsSubmenu.append(anchor);
@@ -236,14 +252,16 @@ const contactLinks = [
     }
 ];
 
-contactLinks.forEach(link => {
+contactLinks.forEach(async(link) => {
+
+    await getCredentials();
 
     const anchor = document.createElement("a");
 
     anchor.classList.add("navBtnSubLink");
 
     anchor.textContent = link.text;
-    anchor.href = window.location.origin + link.href;
+    anchor.href = credentials.url + link.href;
     anchor.target = "_blank";
 
     contactSubmenu.append(anchor);
@@ -274,7 +292,7 @@ navTabBrandBox.classList.add("navTabBrandBox");
 
 const navTabBrandLogo = document.createElement("img");
 navTabBrandLogo.classList.add("navTabBrandLogo");
-navTabBrandLogo.setAttribute("src", "../Images/Logos/BrandLogo.png");
+navTabBrandLogo.setAttribute("src", "../Images/Logos/BrandLogo.PNG");
 navTabBrandLogo.alt = "A K Trading Company | Interior Solutions Logo";
 
 const navTabBrandName = document.createElement("h1");

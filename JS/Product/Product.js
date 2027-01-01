@@ -11,7 +11,7 @@ async function getProductsOfAllCategories(){
 
     const data = await response.json();
 
-    return data.flat()
+    return data.flat();
 
 }
 
